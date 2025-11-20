@@ -1,0 +1,8 @@
+{
+  "id": "giftforu",
+  "name": "Подарок для вас",
+  "version": "1.0",
+  "vendor": "Skyreding",
+  "frontend": true,
+  "backend": true
+}

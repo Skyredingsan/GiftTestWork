@@ -1,0 +1,14 @@
+<div class="gift-product-card" id="gift-product-card" style="display:flex; gap:10px; border:1px solid #ddd; padding:10px; margin-top:10px;">
+    <div class="gift-image">
+        {% if product and product.image %}
+        <img id="gift-product-image" src="{{ product.image }}" alt="{{ product.name }}" style="max-width:120px; max-height:120px;" />
+        {% else %}
+        <img id="gift-product-image" src="" alt="" style="max-width:120px; max-height:120px; display:none;" />
+        {% endif %}
+    </div>
+    <div class="gift-meta">
+        <h2 class="gift-title" id="gift-product-name">{% if product %}{{ product.name }}{% else %}{% endif %}</h2>
+        <div class="gift-price" id="gift-product-price">{% if product %}{{ product.price }}{% endif %}</div>
+        <a class="gift-link" id="gift-product-link" href="#" target="_blank">Перейти на страницу товара</a>
+    </div>
+</div>
